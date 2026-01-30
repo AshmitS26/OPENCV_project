@@ -1,0 +1,3 @@
+1.In this project I processed the video frame by frame, converted the BGR color space to HSV color space then using a color range I converted it into a binary mask. Then i applied morphological operations to reduce noise after that using contours i filtered and selected largest contour.Now using its centroid a boundary box is drawn which tracks the object
+2.Due to light variation and noise in centroid position object tracking might not be that accurate.Also there might be momentary loss in contour detection.
+3.Possible improvement could be to use external tracking libraries (e.g., YOLO, DeepSORT) or using machine learning.We could have used optical flow
